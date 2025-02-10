@@ -18,7 +18,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 # Project Design
 ## Brainstorming Design
-
+<img src ="https://github.com/user-attachments/assets/2b33f301-d836-4023-af77-4d593e683fc0" width ="250">
 
 # Languages and Tools
 ## Programming Languages and Frameworks
@@ -52,6 +52,8 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 ## Sprint 0
 1. <a href ="https://youtu.be/oROgPNKbBQo"> Watch Retrospective  </a>  | <a href = "https://drive.google.com/file/d/1cSdcIb8ZuSC9Qo1E_Z0q3P3jQ7vnDu1s/view?usp=drive_link"> Click here to download file  </a><br>
+
+
 
 
 
