@@ -12,7 +12,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 # Team Members
 
-| <img src ="https://github.com/user-attachments/assets/4dedb698-7481-455e-8232-01a109209803" width ="250"> <br>**Rathan Jayaanath Singavarapu**<br> [rs28795n@pace.edu](mailto:rs28795n@pace.edu) <br> [rathan.jayanath@gmail.com](mailto:rathan.jayanath@gmail.com) <br> Team Lead/Scrum Master / Full Stack Developer | <img src ="https://github.com/user-attachments/assets/81db1cd1-b6ed-4ed2-a18f-4593c1fe196d" width ="250"> <br> **Koundinya Pidaparthy** <br> [kp10566n@pace.edu](mailto:kp10566n@pace.edu) <br>[koundinyapidaparthy@gmail.com](mailto:koundinyapidaparthy@gmail.com) <br> Lead Full Stack Developer  | <img src ="https://github.com/user-attachments/assets/633fa3e0-7f73-4bf5-a7a5-025782817265" width ="250"> <br> **Avinash Manchala** <br> [am21869n@pace.edu](mailto:am21869n@pace.edu) <br> [avinashmanchala123@gmail.com](mailto:avinashmanchala123@gmail.com) <br> Full Stack Developer / UI Designer| <img src="https://github.com/user-attachments/assets/93c0d658-72c3-4f7f-af35-f54a65f249c1" width="180"> <br> **Sujit Suprabhat Tubki** <br> [st13486n@pace.edu@pace.edu](mailto:st13486n@pace.edu@pace.edu) <br> [sujittubki@protonmail.com@gmail.com](mailto:sujittubki@protonmail.com@gmail.com) <br>Tester/Quality Assurance|
+| <img src ="https://github.com/user-attachments/assets/4dedb698-7481-455e-8232-01a109209803" width ="250"> <br>**Rathan Jayanath Singavarapu**<br> [rs28795n@pace.edu](mailto:rs28795n@pace.edu) <br> [rathan.jayanath@gmail.com](mailto:rathan.jayanath@gmail.com) <br> Team Lead/Scrum Master / Full Stack Developer | <img src ="https://github.com/user-attachments/assets/81db1cd1-b6ed-4ed2-a18f-4593c1fe196d" width ="250"> <br> **Koundinya Pidaparthy** <br> [kp10566n@pace.edu](mailto:kp10566n@pace.edu) <br>[koundinyapidaparthy@gmail.com](mailto:koundinyapidaparthy@gmail.com) <br> Lead Full Stack Developer  | <img src ="https://github.com/user-attachments/assets/633fa3e0-7f73-4bf5-a7a5-025782817265" width ="250"> <br> **Avinash Manchala** <br> [am21869n@pace.edu](mailto:am21869n@pace.edu) <br> [avinashmanchala123@gmail.com](mailto:avinashmanchala123@gmail.com) <br> Full Stack Developer / UI Designer| <img src="https://github.com/user-attachments/assets/93c0d658-72c3-4f7f-af35-f54a65f249c1" width="180"> <br> **Sujit Suprabhat Tubki** <br> [st13486n@pace.edu@pace.edu](mailto:st13486n@pace.edu@pace.edu) <br> [sujittubki@protonmail.com@gmail.com](mailto:sujittubki@protonmail.com@gmail.com) <br>Tester/Quality Assurance|
 |---|---|---|---|
 | <img src ="https://github.com/user-attachments/assets/87dd5aee-7f62-403d-aecd-0147e13ccfb1" width ="250"> <br>**Sairam Maddela**<br> [sm62099n@pace.edu](mailto:sm62099n@pace.edu) <br> [maddelasairam27@gmail.com](mailto:maddelasairam27@gmail.com) <br> Full Stack Testing Engineer | <img src ="https://github.com/user-attachments/assets/0e8161f4-3afd-451f-ba3b-44825d5510e3" width ="250"> <br> **Pranay Kumar Reddy Chamala** <br> [pc66524n@pace.edu](mailto:pc66524n@pace.edu) <br>[pranay.chamala@gmail.com](mailto:pranay.chamala@gmail.com) <br> AI & ML Lead Engineer   | <img src="https://github.com/user-attachments/assets/26f22468-fa8c-498b-a73d-f26501450735" width="250"> <br> **Murali Kummari** <br> [mk36335n@pace.edu](mailto:mk36335n@pace.edu) <br> [kummarimurali29@gmail.com](mailto:kummarimurali29@gmail.com) <br>AI & ML Engineer & Tester | <img src="https://github.com/user-attachments/assets/da123c38-b691-46f5-92d0-cea20ffb03b1" width="250"> <br> **Uday Kumar Reddy L** <br> [ul55671n@pace.edu](mailto:ul55671n@pace.edu) <br> [udayniki1999@gmail.com](mailto:udayniki1999@gmail.com) <br>AI & ML Engineer & Tester|
 
@@ -39,7 +39,17 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
 ### Sprint 0
+1. <a href ="https://youtu.be/aO91jHJceXo"> Watch deliverable 1 presentation video  </a>  | <a href = "https://drive.google.com/file/d/12X2gtmzKd3CjRVMNceFQ4s3BNdGxNqH3/view?usp=drive_link"> Click here to download file  </a><br>
+
 1a.<br>
 1b.
+
+## Retrospective
+
+## Sprint 0
+1. <a href ="https://youtu.be/oROgPNKbBQo"> Watch Retrospective  </a>  | <a href = "https://drive.google.com/file/d/1cSdcIb8ZuSC9Qo1E_Z0q3P3jQ7vnDu1s/view?usp=drive_link"> Click here to download file  </a><br>
+
+
+
 
 
