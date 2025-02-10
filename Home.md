@@ -1,5 +1,5 @@
 # USpark - Pace University Capstone Project
-<img src= "https://github.com/user-attachments/assets/2c06af7d-12b8-45bd-b3fa-8f0ea51e5029" alt="Uspark.logo.jpg" width = "200"><br>
+<img src= "https://github.com/user-attachments/assets/9b168020-a9bd-4373-bcf6-32d4e48060e9" alt="Uspark.logo.jpg" width = "200"><br>
 
 Live Website: <a href="Uspark.com" alt="Uspark.com">Coming soon..<br>
 
