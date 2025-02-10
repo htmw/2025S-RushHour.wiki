@@ -16,6 +16,10 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 |---|---|---|---|
 | <img src ="https://github.com/user-attachments/assets/87dd5aee-7f62-403d-aecd-0147e13ccfb1" width ="250"> <br>**Sairam Maddela**<br> [sm62099n@pace.edu](mailto:sm62099n@pace.edu) <br> [maddelasairam27@gmail.com](mailto:maddelasairam27@gmail.com) <br> Full Stack Testing Engineer | <img src ="https://github.com/user-attachments/assets/0e8161f4-3afd-451f-ba3b-44825d5510e3" width ="250"> <br> **Pranay Kumar Reddy Chamala** <br> [pc66524n@pace.edu](mailto:pc66524n@pace.edu) <br>[pranay.chamala@gmail.com](mailto:pranay.chamala@gmail.com) <br> AI & ML Lead Engineer   | <img src="https://github.com/user-attachments/assets/26f22468-fa8c-498b-a73d-f26501450735" width="250"> <br> **Murali Kummari** <br> [mk36335n@pace.edu](mailto:mk36335n@pace.edu) <br> [kummarimurali29@gmail.com](mailto:kummarimurali29@gmail.com) <br>AI & ML Engineer & Tester | <img src="https://github.com/user-attachments/assets/da123c38-b691-46f5-92d0-cea20ffb03b1" width="250"> <br> **Uday Kumar Reddy L** <br> [ul55671n@pace.edu](mailto:ul55671n@pace.edu) <br> [udayniki1999@gmail.com](mailto:udayniki1999@gmail.com) <br>AI & ML Engineer & Tester|
 
+# Project Design
+## Brainstorming Design
+
+
 # Languages and Tools
 ## Programming Languages and Frameworks
 | <img src ="https://github.com/user-attachments/assets/bfa74f38-0c72-43a9-bed8-8396a34dce1d" width ="100"> <br>**ReactJS** | <img src ="https://github.com/user-attachments/assets/89fad3d2-4ca4-4f77-9228-881ab1624de2" width ="100"> <br>**Redux**| <img src="https://github.com/user-attachments/assets/faf59786-2739-4979-843c-0e78efd4caf0" width="100"> <br> **Tailwind CSS**  | <img src="https://github.com/user-attachments/assets/814db44a-5f9a-4f86-8bac-95674875ec35" width="100"> <br> **AXIOS**| <img src="https://github.com/user-attachments/assets/ce46ab0a-5fd7-4af2-9bfb-7a2b8a5a56c7" width="100"> <br> **Websockets**|
