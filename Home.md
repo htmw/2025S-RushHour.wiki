@@ -62,6 +62,15 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Team_Working_Agreement/Rush%20Hour_Team%20Agreement.pdf) | [Team Working Agreement as word document](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Team_Working_Agreement/Rush%20Hour_Team%20Agreement.docx)
 
 
+# Additional Project Artifacts
+## Product Personas
+[Doctor](https://github.com/htmw/2025S-RushHour/blob/c71e1aad1e2b553a2f1c8b1a498fbaab431d8410/Documents/Personas/Doctor%20Persona.pdf)<br>
+[Admin](https://github.com/htmw/2025S-RushHour/blob/c050ea3e0b0c6dd1bfc116248e604e39b1a842fa/Documents/Personas/Admin%20Persona.pdf)<br>
+[Patient](https://github.com/htmw/2025S-RushHour/blob/c050ea3e0b0c6dd1bfc116248e604e39b1a842fa/Documents/Personas/Patient%20Persona.pdf)<br>
+[Patient-2](https://github.com/htmw/2025S-RushHour/blob/c050ea3e0b0c6dd1bfc116248e604e39b1a842fa/Documents/Personas/Patient-2%20Persona.pdf)<br>
+
+
+
 
 
 
