@@ -48,15 +48,22 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 1a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Presentations/Sprint%200%20-%20uSpark.pdf)    <br>
 1b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Presentations/Sprint%200%20-%20uSpark.pptx)
 
-## Retrospective
+## Sprint Burndown Charts and Completed Tasks
 
-## Sprint 0
+
+## Sprint Planning
+
+### Sprint 1
+1. [Watch Sprint 1 Planning](https://www.youtube.com/watch?v=vMr26Fg0Vyk) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Planning/Sprint%201%20Planning.mp4) <br>
+
+
+## Retrospectives
+
+### Sprint 0
 1. [Watch Sprint 0 Retrospective](https://youtu.be/oROgPNKbBQo) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Retrospective/Sprint%200%20Retrospective.mp4) <br>
 
-## Planning
+### Sprint 1 
 
-## Sprint 1
-1. [Watch Sprint 1 Planning](https://www.youtube.com/watch?v=vMr26Fg0Vyk) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Planning/Sprint%201%20Planning.mp4) <br>
 
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Team_Working_Agreement/Rush%20Hour_Team%20Agreement.pdf) | [Team Working Agreement as word document](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Team_Working_Agreement/Rush%20Hour_Team%20Agreement.docx)
@@ -73,6 +80,12 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 [Admin](https://github.com/htmw/2025S-RushHour/blob/c050ea3e0b0c6dd1bfc116248e604e39b1a842fa/Documents/Personas/Admin%20Persona.pdf)<br>
 [Patient](https://github.com/htmw/2025S-RushHour/blob/c050ea3e0b0c6dd1bfc116248e604e39b1a842fa/Documents/Personas/Patient%20Persona.pdf)<br>
 [Patient-2](https://github.com/htmw/2025S-RushHour/blob/c050ea3e0b0c6dd1bfc116248e604e39b1a842fa/Documents/Personas/Patient-2%20Persona.pdf)<br>
+
+## User Stories 
+
+## Acceptance Criteria
+
+## Application Test Cases
 
 
 
