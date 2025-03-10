@@ -49,6 +49,8 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 1b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Presentations/Sprint%200%20-%20uSpark.pptx)
 
 ## Sprint Burndown Charts and Completed Tasks
+### Sprint 1
+[Sprint 1 Burndown chart](https://github.com/htmw/2025S-RushHour/blob/9858c21caf76626b55c03352cfb69f5e6f54cbd7/Documents/Burndown_Charts/Sprint%201%20Burndown%20chart.jpeg) | [Sprint 1 Completed Tasks]  <br>
 
 
 ## Sprint Planning
