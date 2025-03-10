@@ -61,7 +61,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Team_Working_Agreement/Rush%20Hour_Team%20Agreement.pdf) | [Team Working Agreement as word document](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Team_Working_Agreement/Rush%20Hour_Team%20Agreement.docx)
 
-#Diagrams
+# Diagrams
 ## Architecture Diagram
 [Conceptual Diagram]
 [Sequence Diagram]
