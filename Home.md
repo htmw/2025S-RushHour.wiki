@@ -64,9 +64,9 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ## Sprint Planning
 
 ### Sprint 1
-1. [Watch Sprint 1 Planning](https://www.youtube.com/watch?v=vMr26Fg0Vyk) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Planning/Sprint%201%20Planning.mp4) <br>
+[Watch Sprint 1 Planning](https://www.youtube.com/watch?v=vMr26Fg0Vyk) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Planning/Sprint%201%20Planning.mp4) <br>
 ### Sprint 2
-1. [Watch Sprint 2 Planning]() | [Click here to download file]() <br>
+[Watch Sprint 2 Planning]() | [Click here to download file]() <br>
 
 ## Retrospectives
 
