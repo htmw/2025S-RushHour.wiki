@@ -51,7 +51,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ### Sprint 1
 
 2a. [Watch Deliverable 2 Presentation Video](https://youtu.be/QsUPWzsGHbc) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/dc02020e52be70064515b52bf5a4bb295098eb74/videos/Review/Sprint1%20Review.mp4) <br>
-2b. [Deliverable 2 Presentation Slide as PowerPoint]() | [Deliverable 2 Presentation Slide as Pdf]() <br>
+2b. [Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/7d4014d4fe0d2734b3020e2e6a1f1c82ddafe518/Documents/Presentations/Sprint%201%20-%20uSpark.pptx) | [Deliverable 2 Presentation Slide as Pdf](https://github.com/htmw/2025S-RushHour/blob/7d4014d4fe0d2734b3020e2e6a1f1c82ddafe518/Documents/Presentations/Sprint%201%20-%20uSpark.pdf) <br>
 2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
 2d. [Watch Sprint 1 Demo](https://youtu.be/tXeDR90pNq0) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/7d4014d4fe0d2734b3020e2e6a1f1c82ddafe518/videos/Demo/Sprint%201.mp4) <br>
 2e. [Sprint 1 Source code](https://github.com/htmw/2025S-RushHour/tree/ae917d07bc37b656f7479782515b88bf340d6993/Code) <br> 
