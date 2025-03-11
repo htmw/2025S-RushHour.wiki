@@ -51,7 +51,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ### Sprint 1
 2a. [Watch Deliverable 2 Presentation Video]() <br>
 2b. [Deliverable 2 Presentation Slide as PowerPoint]() | [Deliverable 2 Presentation Slide as Pdf]() <br>
-2c. [Prototype]()<br>
+2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
 2d. [Demo]() <br>
 2e. [Sprint 1 Source code](https://github.com/htmw/2025S-RushHour/tree/ae917d07bc37b656f7479782515b88bf340d6993/Code) <br> 
 
