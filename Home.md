@@ -56,9 +56,21 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 2d. [Watch Sprint 1 Demo](https://youtu.be/tXeDR90pNq0) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/7d4014d4fe0d2734b3020e2e6a1f1c82ddafe518/videos/Demo/Sprint%201.mp4) <br>
 2e. [Sprint 1 Source code](https://github.com/htmw/2025S-RushHour/tree/ae917d07bc37b656f7479782515b88bf340d6993/Code) <br> 
 
+
+### Sprint 2
+
+2a. [Watch Deliverable 3 Presentation Video]() | [Click here to download file]() <br>
+2b. [Deliverable 3 Presentation Slide as PowerPoint]() | [Deliverable 3 Presentation Slide as Pdf]() <br>
+2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
+2d. [Watch Sprint 2 Demo]() | [Click here to download file]() <br>
+2e. [Sprint 2 Source code]() <br> 
+
+
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
 [Sprint 1 Burndown chart](https://github.com/htmw/2025S-RushHour/blob/9858c21caf76626b55c03352cfb69f5e6f54cbd7/Documents/Burndown_Charts/Sprint%201%20Burndown%20chart.jpeg) | [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Completed%20Stories/Sprint%201.pdf)  <br>
+### Sprint 2
+[Sprint 2 Burndown chart]() | [Sprint 2 Completed Tasks]()  <br>
 
 
 ## Sprint Planning
@@ -67,6 +79,8 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 [Watch Sprint 1 Planning](https://www.youtube.com/watch?v=vMr26Fg0Vyk) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Planning/Sprint%201%20Planning.mp4) <br>
 ### Sprint 2
 [Watch Sprint 2 Planning](https://youtu.be/bdSQmaSA8v4) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Planning/Sprint%202%20Planning.mp4) <br>
+### Sprint 3
+[Watch Sprint 3 Planning]() | [Click here to download file]() <br>
 
 
 ## Retrospectives
@@ -77,13 +91,18 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ### Sprint 1 
 1. [Watch Sprint 1 Retrospective](https://youtu.be/Zkk8OateLxQ) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/dc02020e52be70064515b52bf5a4bb295098eb74/videos/Retrospective/Sprint%201%20Retrospective.mp4) <br>
 
+### Sprint 2 
+1. [Watch Sprint 2 Retrospective]() | [Click here to download file]() <br>
+
+
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Team_Working_Agreement/Rush%20Hour_Team%20Agreement.pdf) | [Team Working Agreement as word document](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Team_Working_Agreement/Rush%20Hour_Team%20Agreement.docx)
 
 # Diagrams
 [Architecture Diagram](https://github.com/htmw/2025S-RushHour/blob/217a3044f0065e73bb47c0157cb6e3264facd821/Diagrams/Uspark_Architecture.pdf)<br>
 [Conceptual Diagram](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Diagrams/Uspark_context.pdf)<br>
-[Sequence Diagram](https://github.com/htmw/2025S-RushHour/blob/217a3044f0065e73bb47c0157cb6e3264facd821/Diagrams/Uspark_Sequence.pdf)
+[Sequence Diagram](https://github.com/htmw/2025S-RushHour/blob/217a3044f0065e73bb47c0157cb6e3264facd821/Diagrams/Uspark_Sequence.pdf)<br>
+[Class Diagram](https://github.com/htmw/2025S-RushHour/blob/9418aec42effa1731328b8f0337afe553549c76a/Diagrams/Uspark%20Class%20Diagram.pdf)
 
 
 # Additional Project Artifacts
