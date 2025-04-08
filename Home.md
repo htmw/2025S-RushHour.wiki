@@ -60,7 +60,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ### Sprint 2
 
 2a. [Watch Deliverable 3 Presentation Video]() | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Review/Sprint%202%20Review.mp4) <br>
-2b. [Deliverable 3 Presentation Slide as PowerPoint]() | [Deliverable 3 Presentation Slide as Pdf]() <br>
+2b. [Deliverable 3 Presentation Slide as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/420edd777aa0c6084db3e9b9fde10e887568eb42/Documents/Presentations/Sprint%202%20-%20uSpark.pptx) | [Deliverable 3 Presentation Slide as Pdf](https://github.com/htmw/2025S-RushHour/blob/420edd777aa0c6084db3e9b9fde10e887568eb42/Documents/Presentations/Sprint%202%20-%20uSpark.pdf) <br>
 2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
 2d. [Watch Sprint 2 Demo](https://youtu.be/wEurNqnK_xU) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Demo/Sprint%202.mp4) <br>
 2e. [Sprint 2 Source code](https://github.com/htmw/2025S-RushHour/tree/ae917d07bc37b656f7479782515b88bf340d6993/Code) <br> 
@@ -116,13 +116,25 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 ### Sprint 1
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Sprint%20Backlogs/Sprint%201/Sprint_backlog.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Sprint%20Backlogs/Sprint%201/Sprint_backlog_sprint1.xlsx)<br>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Sprint%20Backlogs/Sprint%201/Sprint_backlog.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Sprint%20Backlogs/Sprint%201/Sprint_backlog_sprint1.xlsx)<br>.
+
+### Sprint 2
+
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Sprint%20Backlogs/Sprint%202/Sprint2%20Backlog.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Sprint%20Backlogs/Sprint%202/Sprintn2%20Backlog.xlsx)<br>
+
+
+
+
 
 ## Application Test Cases
 
 ### Sprint 1
 
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Test%20Cases/Sprint%201/testcases_sprint1.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Test%20Cases/Sprint%201/testcases_sprint1.xlsx)<br>
+
+### Sprint 2
+
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Test%20Cases/Sprint%202/TestCases-Sprint-2.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Test%20Cases/Sprint%202/TestCases-Sprint-2.xlsx)<br>
 
 
 
