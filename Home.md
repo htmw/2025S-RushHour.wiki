@@ -92,7 +92,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 1. [Watch Sprint 1 Retrospective](https://youtu.be/Zkk8OateLxQ) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/dc02020e52be70064515b52bf5a4bb295098eb74/videos/Retrospective/Sprint%201%20Retrospective.mp4) <br>
 
 ### Sprint 2 
-1. [Watch Sprint 2 Retrospective]() | [Click here to download file]() <br>
+1. [Watch Sprint 2 Retrospective](https://youtu.be/WVswX65jUuU) | [Click here to download file]() <br>
 
 
 ## Team Working Agreement
