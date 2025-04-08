@@ -41,7 +41,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 
 # USpark Final Artifacts
-### [Uspark Technical Paper](https://github.com/htmw/2025S-RushHour/blob/f78cb014e709d03ed93f947e6aca166778f8cd2a/Documents/Technical%20Report/IEEE%20Paper%20capstone.pdf) <br>
+### [Uspark Technical Paper](https://github.com/htmw/2025S-RushHour/blob/f78cb014e709d03ed93f947e6aca166778f8cd2a/Documents/Technical%20Report/IEEE%20Paper%20capstone.pdf) |  [Download Technical Paper as Word Document](https://github.com/htmw/2025S-RushHour/blob/0735480727afb4e89ebf0d636bdd681815b24214/Documents/Technical%20Report/IEEE%20Paper%20Format%20Technical%20Paper.docx) <br>
 
 
 
@@ -85,7 +85,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ### Sprint 2
 [Watch Sprint 2 Planning](https://youtu.be/bdSQmaSA8v4) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Planning/Sprint%202%20Planning.mp4) <br>
 ### Sprint 3
-[Watch Sprint 3 Planning]() | [Click here to download file]() <br>
+[Watch Sprint 3 Planning](https://youtu.be/pBESMSzrNm0) | [Click here to download file]() <br>
 
 
 ## Retrospectives
