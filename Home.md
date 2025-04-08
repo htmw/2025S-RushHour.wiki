@@ -40,6 +40,11 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 |---|---|---|---|
 
 
+# USpark Final Artifacts
+### [Uspark Technical Paper](https://github.com/htmw/2025S-RushHour/blob/f78cb014e709d03ed93f947e6aca166778f8cd2a/Documents/Technical%20Report/IEEE%20Paper%20capstone.pdf) <br>
+
+
+
 # CS691 Deliverables
 ## Presentations (Sprint Reviews)
 ### Sprint 0
