@@ -70,7 +70,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ### Sprint 1
 [Sprint 1 Burndown chart](https://github.com/htmw/2025S-RushHour/blob/9858c21caf76626b55c03352cfb69f5e6f54cbd7/Documents/Burndown_Charts/Sprint%201%20Burndown%20chart.jpeg) | [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Completed%20Stories/Sprint%201.pdf)  <br>
 ### Sprint 2
-[Sprint 2 Burndown chart](https://github.com/htmw/2025S-RushHour/blob/b5518faeccdc1910f942afe8cdf993b828c4241e/Documents/Burndown_Charts/Sprint%202%20Burndown%20Chart.jpeg) | [Sprint 2 Completed Tasks]()  <br>
+[Sprint 2 Burndown chart](https://github.com/htmw/2025S-RushHour/blob/b5518faeccdc1910f942afe8cdf993b828c4241e/Documents/Burndown_Charts/Sprint%202%20Burndown%20Chart.jpeg) | [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Completed%20Stories/Sprint%202.pdf)  <br>
 
 
 ## Sprint Planning
