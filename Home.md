@@ -62,7 +62,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 2a. [Watch Deliverable 3 Presentation Video]() | [Click here to download file]() <br>
 2b. [Deliverable 3 Presentation Slide as PowerPoint]() | [Deliverable 3 Presentation Slide as Pdf]() <br>
 2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
-2d. [Watch Sprint 2 Demo]() | [Click here to download file]() <br>
+2d. [Watch Sprint 2 Demo](https://youtu.be/wEurNqnK_xU) | [Click here to download file]() <br>
 2e. [Sprint 2 Source code]() <br> 
 
 
