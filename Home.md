@@ -41,6 +41,9 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 
 # USpark Final Artifacts
+## Final MVP Demo 
+[Watch MVP Demo Video](https://youtu.be/7mQk04uUGtw) | [Download MVP Demo Video]() <br>
+
 ### [Uspark Technical Paper](https://github.com/htmw/2025S-RushHour/blob/f78cb014e709d03ed93f947e6aca166778f8cd2a/Documents/Technical%20Report/IEEE%20Paper%20capstone.pdf) |  [Download Technical Paper as Word Document](https://github.com/htmw/2025S-RushHour/blob/0735480727afb4e89ebf0d636bdd681815b24214/Documents/Technical%20Report/IEEE%20Paper%20Format%20Technical%20Paper.docx) <br>
 
 
@@ -75,7 +78,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 2a. [Watch Deliverable 4 Presentation Video](https://youtu.be/LGBBQrKTDpI) | [Click here to download file]() <br>
 2b. [Deliverable 4 Presentation Slide as PowerPoint]() | [Deliverable 4 Presentation Slide as Pdf]() <br>
 2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
-2d. [Watch Sprint 3 Demo]() | [Click here to download file]() <br> 
+2d. [Watch Sprint 3 Demo](https://youtu.be/NFWn2OmFl7k) | [Click here to download file]() <br> 
 
 
 ## Sprint Burndown Charts and Completed Tasks
@@ -118,6 +121,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 [Conceptual Diagram](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Diagrams/Uspark_context.pdf)<br>
 [Sequence Diagram](https://github.com/htmw/2025S-RushHour/blob/217a3044f0065e73bb47c0157cb6e3264facd821/Diagrams/Uspark_Sequence.pdf)<br>
 [Class Diagram](https://github.com/htmw/2025S-RushHour/blob/9418aec42effa1731328b8f0337afe553549c76a/Diagrams/Uspark%20Class%20Diagram.pdf)
+[State Diagram](https://github.com/htmw/2025S-RushHour/blob/70f1753044579c7d270660d03b83b14e54817f39/Diagrams/Uspark_statediagram.pdf)
 
 
 # Additional Project Artifacts
