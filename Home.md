@@ -72,7 +72,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 ### Sprint 3
 
-2a. [Watch Deliverable 4 Presentation Video]() | [Click here to download file]() <br>
+2a. [Watch Deliverable 4 Presentation Video](https://youtu.be/LGBBQrKTDpI) | [Click here to download file]() <br>
 2b. [Deliverable 4 Presentation Slide as PowerPoint]() | [Deliverable 4 Presentation Slide as Pdf]() <br>
 2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
 2d. [Watch Sprint 3 Demo]() | [Click here to download file]() <br> 
@@ -107,7 +107,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 1. [Watch Sprint 2 Retrospective](https://youtu.be/WVswX65jUuU) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Retrospective/Sprint%202%20Retrospective.mp4) <br>
 
 ### Sprint 3 
-1. [Watch Sprint 2 Retrospective]() | [Click here to download file]() <br>
+1. [Watch Sprint 2 Retrospective](https://youtu.be/3trPF9HjrkI) | [Click here to download file]() <br>
 
 
 ## Team Working Agreement
@@ -131,7 +131,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 ### Sprint 1
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Sprint%20Backlogs/Sprint%201/Sprint_backlog.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Sprint%20Backlogs/Sprint%201/Sprint_backlog_sprint1.xlsx)<br>.
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Sprint%20Backlogs/Sprint%201/Sprint_backlog.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Sprint%20Backlogs/Sprint%201/Sprint_backlog_sprint1.xlsx)<br>
 
 ### Sprint 2
 
