@@ -70,6 +70,13 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 2d. [Watch Sprint 2 Demo](https://youtu.be/wEurNqnK_xU) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Demo/Sprint%202.mp4) <br>
 2e. [Sprint 2 Source code](https://github.com/htmw/2025S-RushHour/tree/ae917d07bc37b656f7479782515b88bf340d6993/Code) <br> 
 
+### Sprint 3
+
+2a. [Watch Deliverable 4 Presentation Video]() | [Click here to download file]() <br>
+2b. [Deliverable 4 Presentation Slide as PowerPoint]() | [Deliverable 4 Presentation Slide as Pdf]() <br>
+2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
+2d. [Watch Sprint 3 Demo]() | [Click here to download file]() <br> 
+
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
@@ -98,6 +105,9 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 ### Sprint 2 
 1. [Watch Sprint 2 Retrospective](https://youtu.be/WVswX65jUuU) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Retrospective/Sprint%202%20Retrospective.mp4) <br>
+
+### Sprint 3 
+1. [Watch Sprint 2 Retrospective]() | [Click here to download file]() <br>
 
 
 ## Team Working Agreement
