@@ -46,9 +46,11 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 ## Application Manuals
 ### User Manual
-[View User Manual as PDF](https://github.com/htmw/2025S-RushHour/tree/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/User%20Manual) | [Download User Manual as Word Document]()<br>
+[View User Manual as PDF](https://github.com/htmw/2025S-RushHour/tree/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/User%20Manual) | [Download User Manual as Word Document](https://github.com/htmw/2025S-RushHour/tree/14db450202842948bdc365030686e422e95ce73c/Documents/User%20Manual)<br>
 ### Deployment Manual
 [View Deployment Manual as PDF](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Deployment%20Manual/Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Deployment%20Manual/Deployment%20Manual.docx) <br>
+### API Documentation
+[View API Documentation as PDF](https://github.com/htmw/2025S-RushHour/blob/66e3bc5968139eae2e4e0a194b57517335532b67/Documents/Api%20Documentation/Api%20Documentation.pdf) | [Download API Documentation as Word Document]() <br>
 
 ### Uspark Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2025S-RushHour/blob/f78cb014e709d03ed93f947e6aca166778f8cd2a/Documents/Technical%20Report/IEEE%20Paper%20capstone.pdf) |  [Download Technical Paper as Word Document](https://github.com/htmw/2025S-RushHour/blob/0735480727afb4e89ebf0d636bdd681815b24214/Documents/Technical%20Report/IEEE%20Paper%20Format%20Technical%20Paper.docx) <br>
@@ -168,7 +170,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Test%20Cases/Sprint%202/TestCases-Sprint-2.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Test%20Cases/Sprint%202/TestCases-Sprint-2.xlsx)<br>
 ### Sprint 3
 
-[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Test%20Cases/Sprint%203/Sprint_3_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook]()<br>
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Test%20Cases/Sprint%203/Sprint_3_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/66e3bc5968139eae2e4e0a194b57517335532b67/Documents/Test%20Cases/Sprint%203/Sprint_3_Test_Cases.xlsx)<br>
 
 
 
