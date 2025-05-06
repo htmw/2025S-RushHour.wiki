@@ -42,9 +42,16 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 # USpark Final Artifacts
 ## Final MVP Demo 
-[Watch MVP Demo Video](https://youtu.be/7mQk04uUGtw) | [Download MVP Demo Video]() <br>
+[Watch MVP Demo Video](https://youtu.be/7mQk04uUGtw) | [Download MVP Demo Video](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/videos/MVP/Uspark%20MVP.mp4) <br>
 
-### [Uspark Technical Paper](https://github.com/htmw/2025S-RushHour/blob/f78cb014e709d03ed93f947e6aca166778f8cd2a/Documents/Technical%20Report/IEEE%20Paper%20capstone.pdf) |  [Download Technical Paper as Word Document](https://github.com/htmw/2025S-RushHour/blob/0735480727afb4e89ebf0d636bdd681815b24214/Documents/Technical%20Report/IEEE%20Paper%20Format%20Technical%20Paper.docx) <br>
+## Application Manuals
+### User Manual
+[View User Manual as PDF](https://github.com/htmw/2025S-RushHour/tree/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/User%20Manual) | [Download User Manual as Word Document]()<br>
+### Deployment Manual
+[View Deployment Manual as PDF](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Deployment%20Manual/Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Deployment%20Manual/Deployment%20Manual.docx) <br>
+
+### Uspark Technical Paper
+[View Technical Paper as PDF](https://github.com/htmw/2025S-RushHour/blob/f78cb014e709d03ed93f947e6aca166778f8cd2a/Documents/Technical%20Report/IEEE%20Paper%20capstone.pdf) |  [Download Technical Paper as Word Document](https://github.com/htmw/2025S-RushHour/blob/0735480727afb4e89ebf0d636bdd681815b24214/Documents/Technical%20Report/IEEE%20Paper%20Format%20Technical%20Paper.docx) <br>
 
 
 
@@ -52,9 +59,8 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ## Presentations (Sprint Reviews)
 ### Sprint 0
 
-1. [Watch deliverable 1 presentation video](https://youtu.be/aO91jHJceXo) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Review/Sprint%200%20Review.mp4)<br>
-1a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Presentations/Sprint%200%20-%20uSpark.pdf)    <br>
-1b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Presentations/Sprint%200%20-%20uSpark.pptx)
+1a. [Watch deliverable 1 presentation video](https://youtu.be/aO91jHJceXo) | [Click here to download file](https://github.com/htmw/2025S-RushHour/raw/refs/heads/main/videos/Review/Sprint%200%20Review.mp4)<br>
+1b. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Presentations/Sprint%200%20-%20uSpark.pdf)  | [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/main/Documents/Presentations/Sprint%200%20-%20uSpark.pptx)
 
 ### Sprint 1
 
@@ -67,18 +73,20 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 ### Sprint 2
 
-2a. [Watch Deliverable 3 Presentation Video](https://youtu.be/YJYskxwzD3k) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Review/Sprint%202%20Review.mp4) <br>
-2b. [Deliverable 3 Presentation Slide as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/420edd777aa0c6084db3e9b9fde10e887568eb42/Documents/Presentations/Sprint%202%20-%20uSpark.pptx) | [Deliverable 3 Presentation Slide as Pdf](https://github.com/htmw/2025S-RushHour/blob/420edd777aa0c6084db3e9b9fde10e887568eb42/Documents/Presentations/Sprint%202%20-%20uSpark.pdf) <br>
-2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
-2d. [Watch Sprint 2 Demo](https://youtu.be/wEurNqnK_xU) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Demo/Sprint%202.mp4) <br>
-2e. [Sprint 2 Source code](https://github.com/htmw/2025S-RushHour/tree/ae917d07bc37b656f7479782515b88bf340d6993/Code) <br> 
+3a. [Watch Deliverable 3 Presentation Video](https://youtu.be/YJYskxwzD3k) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Review/Sprint%202%20Review.mp4) <br>
+3b. [Deliverable 3 Presentation Slide as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/420edd777aa0c6084db3e9b9fde10e887568eb42/Documents/Presentations/Sprint%202%20-%20uSpark.pptx) | [Deliverable 3 Presentation Slide as Pdf](https://github.com/htmw/2025S-RushHour/blob/420edd777aa0c6084db3e9b9fde10e887568eb42/Documents/Presentations/Sprint%202%20-%20uSpark.pdf) <br>
+3c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
+3d. [Watch Sprint 2 Demo](https://youtu.be/wEurNqnK_xU) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Demo/Sprint%202.mp4) <br>
+3e. [Sprint 2 Source code](https://github.com/htmw/2025S-RushHour/tree/ae917d07bc37b656f7479782515b88bf340d6993/Code) <br> 
 
 ### Sprint 3
 
-2a. [Watch Deliverable 4 Presentation Video](https://youtu.be/LGBBQrKTDpI) | [Click here to download file]() <br>
-2b. [Deliverable 4 Presentation Slide as PowerPoint]() | [Deliverable 4 Presentation Slide as Pdf]() <br>
-2c. [Prototype](https://uspark-frontend.vercel.app/login)<br>
-2d. [Watch Sprint 3 Demo](https://youtu.be/NFWn2OmFl7k) | [Click here to download file]() <br> 
+4a. [Watch Deliverable 4 Presentation Video](https://youtu.be/LGBBQrKTDpI) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/videos/Review/Sprint%203%20Review.mp4) <br>
+4b. [Deliverable 4 Presentation Slide as PowerPoint](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Presentations/Sprint%203-%20uSpark.pptx) | [Deliverable 4 Presentation Slide as Pdf](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Presentations/Sprint%203-%20uSpark.pdf) <br>
+4c. [Watch Sprint 3 Demo](https://youtu.be/NFWn2OmFl7k) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/videos/Demo/Spirnt3%20Demo.mp4) <br>
+4d. [Watch MVP Demo Video](https://youtu.be/7mQk04uUGtw) | [Download MVP Demo Video](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/videos/MVP/Uspark%20MVP.mp4) <br>
+4e. [MVP Source code](https://github.com/htmw/2025S-RushHour/tree/ae917d07bc37b656f7479782515b88bf340d6993/Code) <br> 
+
 
 
 ## Sprint Burndown Charts and Completed Tasks
@@ -86,6 +94,8 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 [Sprint 1 Burndown chart](https://github.com/htmw/2025S-RushHour/blob/9858c21caf76626b55c03352cfb69f5e6f54cbd7/Documents/Burndown_Charts/Sprint%201%20Burndown%20chart.jpeg) | [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Documents/Completed%20Stories/Sprint%201.pdf)  <br>
 ### Sprint 2
 [Sprint 2 Burndown chart](https://github.com/htmw/2025S-RushHour/blob/b5518faeccdc1910f942afe8cdf993b828c4241e/Documents/Burndown_Charts/Sprint%202%20Burndown%20Chart.jpeg) | [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Completed%20Stories/Sprint%202.pdf)  <br>
+### Sprint 3
+[Sprint 3 Burndown chart](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Burndown_Charts/Sprint%203%20Burndown%20Chart.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Completed%20Stories/Sprint%203.pdf)  <br>
 
 
 ## Sprint Planning
@@ -110,7 +120,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 1. [Watch Sprint 2 Retrospective](https://youtu.be/WVswX65jUuU) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/ff71f2ffab1c2a2f4c60a7f14bb66589d448ccbc/videos/Retrospective/Sprint%202%20Retrospective.mp4) <br>
 
 ### Sprint 3 
-1. [Watch Sprint 2 Retrospective](https://youtu.be/3trPF9HjrkI) | [Click here to download file]() <br>
+1. [Watch Sprint 2 Retrospective](https://youtu.be/3trPF9HjrkI) | [Click here to download file](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/videos/Retrospective/Sprint%203%20%20Retrospective.mp4) <br>
 
 
 ## Team Working Agreement
@@ -141,7 +151,9 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Sprint%20Backlogs/Sprint%202/Sprint2%20Backlog.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Sprint%20Backlogs/Sprint%202/Sprintn2%20Backlog.xlsx)<br>
 
+### Sprint 3
 
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Sprint%20Backlogs/Sprint%203/Sprint%203%20User%20Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Sprint%20Backlogs/Sprint%203/Sprint%203%20User%20Stories.xlsx)<br>
 
 
 
@@ -154,6 +166,9 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 ### Sprint 2
 
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Test%20Cases/Sprint%202/TestCases-Sprint-2.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025S-RushHour/blob/70950edaadec54991fd6e7eaee08f261d1a63cfe/Documents/Test%20Cases/Sprint%202/TestCases-Sprint-2.xlsx)<br>
+### Sprint 3
+
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025S-RushHour/blob/28ce310a9ab37ca2c51ad47b710e48d744be7dbf/Documents/Test%20Cases/Sprint%203/Sprint_3_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook]()<br>
 
 
 
