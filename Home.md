@@ -1,7 +1,7 @@
 # USpark - Pace University Capstone Project
 <img src= "https://github.com/htmw/2025S-RushHour/blob/main/images/Logo/uSparl_Logo.jpeg" alt="Uspark.logo.jpg" width = "200"><br>
 
-Live Website: <a href="Uspark.com" alt="Uspark.com">Coming soon..<br>
+Live Website: <a href="Uspark.com" alt="Uspark.com">[USpark](https://staging-lac.vercel.app/login)<br>
 
 Team Email:  <a href="teamuspark@gmail.com" alt="teamuspark@gmail.com"> TeamUspark@gmail.com <br>
 
