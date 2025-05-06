@@ -120,7 +120,7 @@ Doctors can use Uspark as their personal virtual assistant that helps them in th
 [Architecture Diagram](https://github.com/htmw/2025S-RushHour/blob/217a3044f0065e73bb47c0157cb6e3264facd821/Diagrams/Uspark_Architecture.pdf)<br>
 [Conceptual Diagram](https://github.com/htmw/2025S-RushHour/blob/ae917d07bc37b656f7479782515b88bf340d6993/Diagrams/Uspark_context.pdf)<br>
 [Sequence Diagram](https://github.com/htmw/2025S-RushHour/blob/217a3044f0065e73bb47c0157cb6e3264facd821/Diagrams/Uspark_Sequence.pdf)<br>
-[Class Diagram](https://github.com/htmw/2025S-RushHour/blob/9418aec42effa1731328b8f0337afe553549c76a/Diagrams/Uspark%20Class%20Diagram.pdf)
+[Class Diagram](https://github.com/htmw/2025S-RushHour/blob/9418aec42effa1731328b8f0337afe553549c76a/Diagrams/Uspark%20Class%20Diagram.pdf)<br>
 [State Diagram](https://github.com/htmw/2025S-RushHour/blob/70f1753044579c7d270660d03b83b14e54817f39/Diagrams/Uspark_statediagram.pdf)
 
 
